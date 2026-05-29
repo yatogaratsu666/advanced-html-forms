@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaeaea; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.form-container {
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #b5b5b5; 
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #000;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 14px;
+}
+
+input[type="email"],
+input[type="tel"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 4px; 
+    font-size: 15px;
+    outline: none;
+}
+
+input[type="email"]:focus,
+input[type="tel"]:focus {
+    border-color: #0000ff;
+}
+
+input.invalid {
+    border: 2px solid #ff0000;
+    background-color: #ffe6e6;
+}
+
+.error-message {
+    color: #ff0000;
+    font-size: 12px;
+    margin-top: 4px;
+    display: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0000ff;
+    border: none;
+    border-radius: 4px; 
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0000cc; 
+}
+
+.success-message {
+    color: #008000;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    display: none;
+}

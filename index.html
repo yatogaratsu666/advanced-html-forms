@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма обратной связи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Связаться с нами</h2>
+    <form id="contactForm" novalidate>
+
+        <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="example@mail.com" required>
+            <div class="error-message" id="emailError">Введите корректный email</div>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Телефон (только +7 и без пробелов и - )</label>
+            <input type="tel" id="phone" placeholder="+79991234567" required>
+            <div class="error-message" id="phoneError">Формат телефона должен быть +7XXXXXXXXXX (11 цифр)</div>
+        </div>
+
+        <div class="form-group">
+            <label for="file">Прикрепить файл (только JPEG/JPG)</label>
+            <input type="file" id="file" accept=".jpg, .jpeg" required>
+            <div class="error-message" id="fileError">Допускаются только файлы формата JPEG/JPG</div>
+        </div>
+
+        <button type="submit">Отправить</button>
+        <div class="success-message" id="successMessage">Форма успешно отправлена!</div>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
